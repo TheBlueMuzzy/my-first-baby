@@ -3,6 +3,16 @@
 _Last updated: 2026-06-29_
 
 ## ▶ RESUME HERE
+**ON HOLD (2026-10-13)** — Muzzy: not working on this "until we get pregnant again".
+Supabase free project was paused 85 days; resumed once to back up, then left to sleep again.
+It's resumable from the dashboard until **23 Aug 2027**; after that only downloadable.
+- Database setup (tables, security rules, functions, photo bucket, realtime) → `supabase/setup.sql`.
+- Data + both Gallery photos → PRIVATE backup at `Documents/my-first-baby-backup-2026-10-13/`
+  on the PC (Muzzy copying it to Google Drive). Never commit it — repo is public.
+- To restart: resume the old project if before Aug 2027, else new free project + run
+  `setup.sql` (steps at top of the file), point `.env` at it, re-import backup if wanted.
+
+_Older notes below (from June 2026):_
 Cloud sync, accounts, the photo gallery, AND deployment are **done and verified**.
 The app is LIVE: **https://thebluemuzzy.github.io/my-first-baby/**
 (repo: https://github.com/TheBlueMuzzy/my-first-baby, public).
