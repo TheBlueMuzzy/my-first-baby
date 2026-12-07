@@ -27,3 +27,5 @@ Runs on-device today (localStorage). Shared sync + photos via Supabase are being
 Keys live in a gitignored `.env`. The app is for the two of us.
 
 > **Reference only.** Our OB, midwife, and pediatrician override anything in here.
+
+© 2026 MuzzyMade. All rights reserved — see [LICENSE](LICENSE).
